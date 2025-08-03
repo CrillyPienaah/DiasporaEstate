@@ -11,6 +11,7 @@ import Home from "@/pages/home";
 import Dashboard from "@/pages/dashboard";
 import Properties from "@/pages/properties";
 import AnalyticsPage from "@/pages/analytics";
+import Community from "@/pages/community";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -22,6 +23,7 @@ function Router() {
       <Route path="/dashboard" component={Dashboard} />
       <Route path="/properties" component={Properties} />
       <Route path="/analytics" component={AnalyticsPage} />
+      <Route path="/community" component={Community} />
       <Route component={NotFound} />
     </Switch>
   );
