@@ -8,6 +8,25 @@ E. Wells Realty is a full-stack web application designed for the African diaspor
 
 Preferred communication style: Simple, everyday language.
 
+## Recent Changes (January 2025)
+
+### Comprehensive Analytics & Performance Framework
+- **Analytics Dashboard**: Complete real-time analytics dashboard at `/analytics` with live metrics visualization
+- **Event Tracking**: Comprehensive user interaction tracking across all pages and components
+- **Performance Monitoring**: API response time tracking, page load metrics, and Core Web Vitals monitoring
+- **Demo Mode**: Guided tour functionality with step-by-step walkthrough for professional presentations
+- **Cultural Elements**: African-inspired design patterns and animated statistics
+- **WhatsApp Integration**: Floating contact button with pre-filled investment inquiry messages
+- **A/B Testing Framework**: Ready-to-use split testing utilities for conversion optimization
+- **Investment Profiler**: Multi-step form with demo auto-fill and family collaboration features
+
+### Technical Enhancements
+- **Framer Motion**: Added for smooth animations and improved user experience
+- **Google Analytics 4**: Fully integrated with environment variable configuration
+- **Web Vitals**: Real-time Core Web Vitals tracking with performance warnings
+- **Trust Badges**: Professional regulatory compliance and social proof elements
+- **Advanced Components**: Investor profiler, recommendations engine, and comparison tools
+
 ## System Architecture
 
 ### Frontend Architecture
@@ -59,7 +78,11 @@ Preferred communication style: Simple, everyday language.
 - **TanStack Query**: Server state management and data fetching
 - **React Hook Form**: Form handling with validation support
 - **Zod**: Runtime type validation and schema validation
-- **Google Analytics**: User analytics and tracking (configurable via environment variables)
+- **Google Analytics 4**: Production-ready user analytics and tracking
+- **Framer Motion**: Advanced animations and micro-interactions
+- **Web Vitals**: Core Web Vitals performance monitoring
+- **Custom Analytics Framework**: Real-time event tracking and demo dashboard
+- **Performance Monitor**: API response time and page load tracking with 200ms/2s targets
 
 ### Build and Development Tools
 - **Vite**: Fast build tool with hot module replacement

@@ -1,6 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { Shield, Lock, PlayCircle } from "lucide-react";
 import { useAnalytics } from "@/hooks/use-analytics";
+import AfricanPattern from "@/components/african-pattern";
+import AnimatedStat from "@/components/animated-stat";
 
 interface HeroSectionProps {
   onDemoStart?: () => void;
@@ -10,14 +12,24 @@ export default function HeroSection({ onDemoStart }: HeroSectionProps) {
   const { trackClick } = useAnalytics();
   return (
     <section className="bg-gradient-to-br from-primary to-green-600 text-white relative overflow-hidden">
-      <div className="absolute inset-0 opacity-10 african-pattern"></div>
+      {/* Background Pattern */}
+      <div className="absolute inset-0 opacity-5">
+        <AfricanPattern />
+      </div>
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>
             <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              Invest in Real Estate
-              <span className="text-yellow-300 block">Built for Our Community</span>
+              E. Wells Realty: Your Gateway to the
+              <span className="text-yellow-300 block">$6 Billion Diaspora Opportunity</span>
             </h1>
+            
+            {/* Animated Statistics */}
+            <div className="flex justify-start gap-8 my-8">
+              <AnimatedStat label="Years Trusted" value={11} suffix="+" />
+              <AnimatedStat label="Properties" value={500} suffix="+" />
+              <AnimatedStat label="Countries" value={3} />
+            </div>
             <p className="text-xl mb-8 text-green-100">
               Join thousands of African diaspora investors building generational wealth through strategic real estate investments.
             </p>

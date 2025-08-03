@@ -206,3 +206,32 @@ export const trackEvent = (
     value
   });
 };
+
+// Advanced event tracking
+export const trackAdvancedEvent = (eventName: string, properties: Record<string, any>) => {
+  Analytics.track(eventName, {
+    ...properties,
+    timestamp: Date.now(),
+    url: window.location.href,
+    referrer: document.referrer
+  });
+};
+
+// Track user journey milestones
+export const trackMilestone = (milestone: string, data?: Record<string, any>) => {
+  Analytics.track('milestone_reached', {
+    milestone,
+    ...data,
+    timestamp: Date.now()
+  });
+};
+
+// Track A/B test events
+export const trackABTest = (testName: string, variant: string, event: string) => {
+  Analytics.track('ab_test_event', {
+    test_name: testName,
+    variant,
+    event,
+    timestamp: Date.now()
+  });
+};

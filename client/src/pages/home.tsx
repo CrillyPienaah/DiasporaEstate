@@ -8,6 +8,7 @@ import CommunitySection from "@/components/community-section";
 import Footer from "@/components/footer";
 import DemoGuide from "@/components/demo-guide";
 import WhatsAppButton from "@/components/whatsapp-button";
+import TrustBadges from "@/components/trust-badges";
 import { useAnalytics } from "@/hooks/use-analytics";
 import { PerformanceMonitor } from "@shared/performance";
 
@@ -39,6 +40,7 @@ export default function Home() {
       )}
       <Navigation onDemoStart={handleDemoStart} />
       <HeroSection onDemoStart={handleDemoStart} />
+      <TrustBadges />
       <StatsOverview />
       <DashboardPreview />
       <FeaturedProperties />
