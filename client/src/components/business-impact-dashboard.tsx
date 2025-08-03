@@ -7,6 +7,7 @@ import { Progress } from '@/components/ui/progress';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { 
   TrendingUp, 
+  TrendingDown,
   Eye, 
   Target, 
   Zap, 
@@ -16,7 +17,12 @@ import {
   ArrowUp,
   ArrowRight,
   CheckCircle2,
-  AlertTriangle
+  AlertTriangle,
+  Globe,
+  Clock,
+  DollarSign,
+  XCircle,
+  BarChart3
 } from 'lucide-react';
 import { useAnalytics } from '@/hooks/use-analytics';
 
@@ -177,12 +183,223 @@ export default function BusinessImpactDashboard() {
       </div>
 
       {/* Detailed Analytics */}
-      <Tabs defaultValue="projections" className="space-y-6">
-        <TabsList className="grid w-full grid-cols-3">
-          <TabsTrigger value="projections">Growth Projections</TabsTrigger>
-          <TabsTrigger value="features">AI Features</TabsTrigger>
+      <Tabs defaultValue="cost-savings" className="space-y-6">
+        <TabsList className="grid w-full grid-cols-5">
+          <TabsTrigger value="cost-savings">Cost Savings</TabsTrigger>
+          <TabsTrigger value="expansion">Market Expansion</TabsTrigger>
+          <TabsTrigger value="brutal-truth">Reality Check</TabsTrigger>
+          <TabsTrigger value="projections">Growth</TabsTrigger>
           <TabsTrigger value="roi">ROI Calculator</TabsTrigger>
         </TabsList>
+
+        <TabsContent value="cost-savings" className="space-y-6">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <TrendingDown className="h-5 w-5 text-red-600" />
+                Monthly Cost Reduction Analysis
+              </CardTitle>
+              <p className="text-sm text-gray-600 mt-2">
+                E. Wells currently loses $18,000/month to inefficient manual processes. AI eliminates these costs immediately.
+              </p>
+            </CardHeader>
+            <CardContent>
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="space-y-4">
+                  <h4 className="font-semibold">Current Waste Areas</h4>
+                  <div className="space-y-3">
+                    <div className="flex justify-between items-center p-3 bg-red-50 rounded-lg border-l-4 border-red-500">
+                      <div>
+                        <span className="text-sm font-medium">Manual Property Matching</span>
+                        <p className="text-xs text-gray-600">Staff time matching investors to properties</p>
+                      </div>
+                      <span className="font-bold text-red-600">$5,000</span>
+                    </div>
+                    <div className="flex justify-between items-center p-3 bg-red-50 rounded-lg border-l-4 border-red-500">
+                      <div>
+                        <span className="text-sm font-medium">Marketing Waste</span>
+                        <p className="text-xs text-gray-600">Broad targeting instead of precise</p>
+                      </div>
+                      <span className="font-bold text-red-600">$3,000</span>
+                    </div>
+                    <div className="flex justify-between items-center p-3 bg-red-50 rounded-lg border-l-4 border-red-500">
+                      <div>
+                        <span className="text-sm font-medium">Missed Opportunities</span>
+                        <p className="text-xs text-gray-600">Deals lost due to slow response</p>
+                      </div>
+                      <span className="font-bold text-red-600">$10,000</span>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="space-y-4">
+                  <h4 className="font-semibold">AI Automation Impact</h4>
+                  <div className="p-6 bg-green-50 rounded-lg border border-green-200">
+                    <div className="text-center">
+                      <div className="text-4xl font-bold text-green-600 mb-2">$18,000</div>
+                      <div className="text-sm text-green-700 mb-4">Monthly Savings</div>
+                      <div className="text-2xl font-bold text-green-800 mb-2">$216,000</div>
+                      <div className="text-sm text-green-700">Annual Savings</div>
+                    </div>
+                  </div>
+                  
+                  <div className="p-4 bg-blue-50 rounded-lg">
+                    <h5 className="font-semibold text-blue-800 mb-2">Daily Cost of Inaction</h5>
+                    <div className="text-3xl font-bold text-blue-600">$1,863</div>
+                    <p className="text-sm text-blue-700 mt-1">Every day without AI costs E. Wells $1,863 in inefficiencies</p>
+                  </div>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        </TabsContent>
+
+        <TabsContent value="expansion" className="space-y-6">
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Globe className="h-5 w-5 text-blue-600" />
+                Market Expansion Projections
+              </CardTitle>
+              <p className="text-sm text-gray-600 mt-2">
+                AI enables E. Wells to expand to Nigeria and Kenya with the same team size - 3.25x market capacity
+              </p>
+            </CardHeader>
+            <CardContent>
+              <div className="grid md:grid-cols-3 gap-6">
+                <div className="space-y-4">
+                  <h4 className="font-semibold">Current Market</h4>
+                  <div className="p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                    <div className="text-2xl font-bold text-blue-600">$2M</div>
+                    <div className="text-sm text-blue-700">Ghana Monthly Volume</div>
+                    <p className="text-xs text-gray-600 mt-2">Current market domination</p>
+                  </div>
+                </div>
+                
+                <div className="space-y-4">
+                  <h4 className="font-semibold">AI-Enabled Expansion</h4>
+                  <div className="space-y-3">
+                    <div className="p-3 bg-green-50 rounded-lg border-l-4 border-green-500">
+                      <div className="text-lg font-bold text-green-600">+$3M</div>
+                      <div className="text-sm text-green-700">Nigeria Entry</div>
+                    </div>
+                    <div className="p-3 bg-purple-50 rounded-lg border-l-4 border-purple-500">
+                      <div className="text-lg font-bold text-purple-600">+$1.5M</div>
+                      <div className="text-sm text-purple-700">Kenya Entry</div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="space-y-4">
+                  <h4 className="font-semibold">Total Capacity</h4>
+                  <div className="p-6 bg-gradient-to-br from-green-50 to-blue-50 rounded-lg border border-green-200">
+                    <div className="text-center">
+                      <div className="text-3xl font-bold text-green-600 mb-2">$6.5M</div>
+                      <div className="text-sm text-green-700 mb-3">Monthly Capacity</div>
+                      <Badge className="bg-green-100 text-green-800">Same Team Size</Badge>
+                    </div>
+                  </div>
+                  
+                  <div className="p-4 bg-yellow-50 rounded-lg">
+                    <h5 className="font-semibold text-yellow-800 mb-1">3.25x Growth</h5>
+                    <p className="text-sm text-yellow-700">Without hiring a single additional person</p>
+                  </div>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        </TabsContent>
+
+        <TabsContent value="brutal-truth" className="space-y-6">
+          <Card className="border-red-200">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-red-800">
+                <AlertTriangle className="h-5 w-5 text-red-600" />
+                The Brutal Truth: With vs Without AI
+              </CardTitle>
+              <p className="text-sm text-gray-600 mt-2">
+                The diaspora real estate market is moving online. The only question is whether E. Wells leads or follows.
+              </p>
+            </CardHeader>
+            <CardContent>
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="space-y-4">
+                  <div className="flex items-center gap-2 mb-4">
+                    <XCircle className="h-5 w-5 text-red-600" />
+                    <h4 className="font-semibold text-red-800">Without AI Implementation</h4>
+                  </div>
+                  
+                  <div className="space-y-3">
+                    <div className="p-4 bg-red-50 rounded-lg border border-red-200">
+                      <div className="font-semibold text-red-800">Year 1</div>
+                      <p className="text-sm text-red-700 mt-1">Lose 30% market share to tech-enabled competitors</p>
+                    </div>
+                    <div className="p-4 bg-red-50 rounded-lg border border-red-200">
+                      <div className="font-semibold text-red-800">Year 2</div>
+                      <p className="text-sm text-red-700 mt-1">Become 'traditional' player in evolving market</p>
+                    </div>
+                    <div className="p-4 bg-red-50 rounded-lg border border-red-200">
+                      <div className="font-semibold text-red-800">Year 3</div>
+                      <p className="text-sm text-red-700 mt-1">Acquisition target or market irrelevant</p>
+                    </div>
+                  </div>
+                  
+                  <div className="p-4 bg-gray-50 rounded-lg border-l-4 border-gray-400">
+                    <div className="text-2xl font-bold text-gray-600">-$2.1M</div>
+                    <div className="text-sm text-gray-700">Lost opportunity cost</div>
+                  </div>
+                </div>
+                
+                <div className="space-y-4">
+                  <div className="flex items-center gap-2 mb-4">
+                    <CheckCircle2 className="h-5 w-5 text-green-600" />
+                    <h4 className="font-semibold text-green-800">With AI Implementation</h4>
+                  </div>
+                  
+                  <div className="space-y-3">
+                    <div className="p-4 bg-green-50 rounded-lg border border-green-200">
+                      <div className="font-semibold text-green-800">Year 1</div>
+                      <p className="text-sm text-green-700 mt-1">Capture 30% additional market share</p>
+                    </div>
+                    <div className="p-4 bg-green-50 rounded-lg border border-green-200">
+                      <div className="font-semibold text-green-800">Year 2</div>
+                      <p className="text-sm text-green-700 mt-1">Expand to 3 countries with same team</p>
+                    </div>
+                    <div className="p-4 bg-green-50 rounded-lg border border-green-200">
+                      <div className="font-semibold text-green-800">Year 3</div>
+                      <p className="text-sm text-green-700 mt-1">$50M valuation tech-enabled leader</p>
+                    </div>
+                  </div>
+                  
+                  <div className="p-4 bg-green-50 rounded-lg border-l-4 border-green-500">
+                    <div className="text-2xl font-bold text-green-600">+$6.8M</div>
+                    <div className="text-sm text-green-700">5-year return potential</div>
+                  </div>
+                </div>
+              </div>
+              
+              <div className="mt-6 p-6 bg-yellow-50 border border-yellow-200 rounded-lg">
+                <h5 className="font-semibold text-yellow-800 mb-3">The Window is Closing</h5>
+                <p className="text-yellow-700 mb-4">
+                  "Every relationship you've cultivated, every property you've developed, every trust you've earned - 
+                  AI makes it work 10x harder for you. The diaspora market is moving online. The only question is 
+                  whether E. Wells leads that movement or watches others capture it."
+                </p>
+                
+                <div className="grid md:grid-cols-2 gap-4 mt-4">
+                  <div className="p-3 bg-white rounded border">
+                    <div className="text-lg font-bold text-yellow-800">$90,000</div>
+                    <div className="text-sm text-yellow-700">Total Investment</div>
+                  </div>
+                  <div className="p-3 bg-white rounded border">
+                    <div className="text-lg font-bold text-green-600">$0</div>
+                    <div className="text-sm text-green-700">Risk with 30-day guarantee</div>
+                  </div>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        </TabsContent>
 
         <TabsContent value="projections" className="space-y-6">
           <Card>
@@ -441,6 +658,81 @@ export default function BusinessImpactDashboard() {
                     the majority of market share before competitors can respond. Delay means watching others 
                     build the moat you could have owned.
                   </p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Ultimate Permission to Buy */}
+          <Card className="border-green-200 bg-gradient-to-br from-green-50 to-blue-50">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-green-800">
+                <CheckCircle2 className="h-5 w-5 text-green-600" />
+                Risk-Free Implementation Guarantee
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="space-y-6">
+                <div className="p-6 bg-white rounded-lg border border-green-200">
+                  <h4 className="font-bold text-lg text-gray-900 mb-4">Start with Zero Risk</h4>
+                  <div className="grid md:grid-cols-2 gap-6">
+                    <div className="space-y-3">
+                      <div className="p-3 bg-green-50 rounded-lg">
+                        <div className="text-2xl font-bold text-green-600">$8,000</div>
+                        <div className="text-sm text-green-700">Proof of Concept</div>
+                        <p className="text-xs text-gray-600 mt-1">30-day trial implementation</p>
+                      </div>
+                      <div className="p-3 bg-blue-50 rounded-lg">
+                        <div className="text-2xl font-bold text-blue-600">30 days</div>
+                        <div className="text-sm text-blue-700">Implementation Time</div>
+                        <p className="text-xs text-gray-600 mt-1">See results in first month</p>
+                      </div>
+                    </div>
+                    
+                    <div className="space-y-3">
+                      <div className="p-3 bg-red-50 rounded-lg">
+                        <div className="text-2xl font-bold text-red-600">$0</div>
+                        <div className="text-sm text-red-700">Risk if it Fails</div>
+                        <p className="text-xs text-gray-600 mt-1">Full money-back guarantee</p>
+                      </div>
+                      <div className="p-3 bg-yellow-50 rounded-lg">
+                        <div className="text-2xl font-bold text-yellow-600">$1,863</div>
+                        <div className="text-sm text-yellow-700">Daily Cost of Delay</div>
+                        <p className="text-xs text-gray-600 mt-1">Every day without AI</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="p-6 bg-gray-900 text-white rounded-lg">
+                  <h4 className="font-bold text-xl mb-4">The Emotional Close</h4>
+                  <p className="text-gray-300 leading-relaxed mb-4">
+                    "You've built something remarkable over 11 years. This technology doesn't replace what you've built - it amplifies it.
+                    Every relationship you've cultivated, every property you've developed, every trust you've earned - AI makes it work 10x harder for you."
+                  </p>
+                  <p className="text-yellow-300 font-semibold">
+                    756% ROI. 1.6 month payback. This isn't an expense - it's the best investment E. Wells will ever make.
+                  </p>
+                </div>
+                
+                <div className="grid md:grid-cols-2 gap-4">
+                  <Button 
+                    size="lg" 
+                    className="bg-green-600 hover:bg-green-700 text-white"
+                    onClick={() => trackClick('start_ai_matching_demo')}
+                  >
+                    <Brain className="mr-2 h-5 w-5" />
+                    See AI Match Your Properties
+                  </Button>
+                  <Button 
+                    size="lg" 
+                    variant="outline"
+                    className="border-green-600 text-green-600 hover:bg-green-50"
+                    onClick={() => trackClick('view_growth_dashboard')}
+                  >
+                    <BarChart3 className="mr-2 h-5 w-5" />
+                    Track Your Growth Dashboard
+                  </Button>
                 </div>
               </div>
             </CardContent>
