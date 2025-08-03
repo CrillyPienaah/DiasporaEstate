@@ -10,9 +10,9 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { MessageCircle, Users, Heart, TrendingUp } from 'lucide-react';
 
 const DEMO_PROFILE = {
-  name: "Marcus Johnson",
-  email: "marcus.johnson@demo.com", 
-  whatsapp: "+447700900123",
+  name: "Christopher Crilly Pienaah",
+  email: "christopher.pienaah@demo.com", 
+  whatsapp: "+447700900456",
   country_residence: "United Kingdom",
   budget_min: 400000,
   budget_max: 600000,
@@ -127,7 +127,7 @@ export default function InvestorProfiler({ demoMode = false, onComplete }: Inves
         >
           <div className="flex items-center">
             <div className="animate-spin rounded-full h-4 w-4 border-b-2 border-yellow-600 mr-3"></div>
-            <span className="text-yellow-800 font-medium">Demo Mode: Auto-filling Marcus Johnson's profile...</span>
+            <span className="text-yellow-800 font-medium">Demo Mode: Auto-filling Christopher Crilly Pienaah's profile...</span>
           </div>
         </motion.div>
       )}

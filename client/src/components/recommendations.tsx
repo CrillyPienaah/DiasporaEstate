@@ -166,7 +166,7 @@ export default function Recommendations({ investorProfile, demoMode = false }: R
         {demoMode && (
           <div className="mt-4 p-4 bg-blue-50 border border-blue-200 rounded-lg">
             <p className="text-blue-800">
-              <strong>Demo Mode:</strong> These are sample recommendations for Marcus Johnson's profile. 
+              <strong>Demo Mode:</strong> These are sample recommendations for Christopher Crilly Pienaah's profile. 
               In production, these would be personalized matches from our live property database.
             </p>
           </div>
