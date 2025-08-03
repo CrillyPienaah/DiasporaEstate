@@ -72,9 +72,9 @@ export default function Navigation({ onDemoStart }: NavigationProps) {
             <div className="flex items-center space-x-3">
               <Avatar className="w-8 h-8">
                 <AvatarImage src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=32&h=32&fit=crop&crop=face" alt="User avatar" />
-                <AvatarFallback>MJ</AvatarFallback>
+                <AvatarFallback>CP</AvatarFallback>
               </Avatar>
-              <span className="text-gray-900 font-medium hidden sm:block">Marcus Johnson</span>
+              <span className="text-gray-900 font-medium hidden sm:block">Christopher Crilly Pienaah</span>
             </div>
           </div>
         </div>

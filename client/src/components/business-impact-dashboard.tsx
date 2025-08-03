@@ -313,6 +313,9 @@ export default function BusinessImpactDashboard() {
                 <Zap className="h-5 w-5 text-yellow-600" />
                 AI Implementation ROI Calculator
               </CardTitle>
+              <p className="text-sm text-gray-600 mt-2">
+                Banks offer 5% annually. Stock market averages 10%. This offers 756% - that's 75x better.
+              </p>
             </CardHeader>
             <CardContent>
               <div className="grid md:grid-cols-3 gap-6">
@@ -341,24 +344,28 @@ export default function BusinessImpactDashboard() {
                 </div>
                 
                 <div className="space-y-4">
-                  <h4 className="font-semibold">Annual Returns</h4>
+                  <h4 className="font-semibold">5-Year Compound Returns</h4>
                   <div className="space-y-2">
                     <div className="flex justify-between">
-                      <span className="text-sm">Increased Sales</span>
-                      <span className="font-medium">$480,000</span>
+                      <span className="text-sm">Year 1</span>
+                      <span className="font-medium">$680,000</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-sm">Reduced Marketing</span>
-                      <span className="font-medium">$120,000</span>
+                      <span className="text-sm">Year 2</span>
+                      <span className="font-medium">$1,200,000</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-sm">Efficiency Gains</span>
-                      <span className="font-medium">$80,000</span>
+                      <span className="text-sm">Year 3</span>
+                      <span className="font-medium">$2,100,000</span>
+                    </div>
+                    <div className="flex justify-between text-xs text-gray-600">
+                      <span>Years 4-5</span>
+                      <span>$2,820,000</span>
                     </div>
                     <div className="border-t pt-2">
                       <div className="flex justify-between font-semibold">
-                        <span>Total Annual Return</span>
-                        <span className="text-green-600">$680,000</span>
+                        <span>5-Year Total</span>
+                        <span className="text-green-600">$6,800,000</span>
                       </div>
                     </div>
                   </div>
@@ -370,10 +377,16 @@ export default function BusinessImpactDashboard() {
                     <div className="p-4 bg-green-50 rounded-lg text-center">
                       <div className="text-3xl font-bold text-green-600">756%</div>
                       <div className="text-sm text-green-700">Annual ROI</div>
+                      <div className="text-xs text-green-600 mt-1">75x better than stock market</div>
                     </div>
                     <div className="p-4 bg-blue-50 rounded-lg text-center">
                       <div className="text-2xl font-bold text-blue-600">1.6 months</div>
-                      <div className="text-sm text-blue-700">Payback Period</div>
+                      <div className="text-sm text-blue-700">Break Even</div>
+                      <div className="text-xs text-blue-600 mt-1">Pure profit by month 2</div>
+                    </div>
+                    <div className="p-3 bg-purple-50 rounded-lg text-center">
+                      <div className="text-lg font-bold text-purple-600">$6.8M</div>
+                      <div className="text-xs text-purple-700">5-Year Total Return</div>
                     </div>
                     <Button 
                       className="w-full"
@@ -383,6 +396,51 @@ export default function BusinessImpactDashboard() {
                       <ArrowRight className="ml-2 h-4 w-4" />
                     </Button>
                   </div>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Competitive Timeline */}
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2">
+                <Target className="h-5 w-5 text-red-600" />
+                Competitive Timeline: First-Mover Advantage
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="space-y-6">
+                <div className="grid md:grid-cols-4 gap-4">
+                  <div className="p-4 bg-green-50 rounded-lg border-l-4 border-green-500">
+                    <h5 className="font-semibold text-green-800">Month 1-3</h5>
+                    <p className="text-sm text-green-700 mt-1">You implement</p>
+                    <p className="text-xs text-green-600 mt-2">Competitors unaware</p>
+                  </div>
+                  <div className="p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                    <h5 className="font-semibold text-blue-800">Month 4-6</h5>
+                    <p className="text-sm text-blue-700 mt-1">You dominate</p>
+                    <p className="text-xs text-blue-600 mt-2">Competitors notice</p>
+                  </div>
+                  <div className="p-4 bg-purple-50 rounded-lg border-l-4 border-purple-500">
+                    <h5 className="font-semibold text-purple-800">Month 7-12</h5>
+                    <p className="text-sm text-purple-700 mt-1">Market captured</p>
+                    <p className="text-xs text-purple-600 mt-2">Competitors scramble</p>
+                  </div>
+                  <div className="p-4 bg-yellow-50 rounded-lg border-l-4 border-yellow-500">
+                    <h5 className="font-semibold text-yellow-800">Year 2+</h5>
+                    <p className="text-sm text-yellow-700 mt-1">Moat built</p>
+                    <p className="text-xs text-yellow-600 mt-2">Insurmountable lead</p>
+                  </div>
+                </div>
+                
+                <div className="p-4 bg-red-50 border border-red-200 rounded-lg">
+                  <h5 className="font-semibold text-red-800 mb-2">Window of Opportunity</h5>
+                  <p className="text-sm text-red-700">
+                    The diaspora real estate market is ripe for AI disruption. Early adopters will capture 
+                    the majority of market share before competitors can respond. Delay means watching others 
+                    build the moat you could have owned.
+                  </p>
                 </div>
               </div>
             </CardContent>
