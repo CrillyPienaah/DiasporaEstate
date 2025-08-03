@@ -9,6 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { BarChart3, Zap, Activity, Download, RefreshCw } from "lucide-react";
 import { useAnalytics } from "@/hooks/use-analytics";
+import BusinessImpactDashboard from "@/components/business-impact-dashboard";
 
 export default function Analytics() {
   const { trackClick } = useAnalytics();
@@ -78,21 +79,29 @@ export default function Analytics() {
           </div>
         </div>
 
-        <Tabs defaultValue="analytics" className="space-y-6">
-          <TabsList className="grid w-full grid-cols-3">
+        <Tabs defaultValue="business-impact" className="space-y-6">
+          <TabsList className="grid w-full grid-cols-4">
+            <TabsTrigger value="business-impact" className="flex items-center">
+              <Zap className="h-4 w-4 mr-2" />
+              Business Impact
+            </TabsTrigger>
             <TabsTrigger value="analytics" className="flex items-center">
               <BarChart3 className="h-4 w-4 mr-2" />
               User Analytics
             </TabsTrigger>
             <TabsTrigger value="performance" className="flex items-center">
-              <Zap className="h-4 w-4 mr-2" />
+              <Activity className="h-4 w-4 mr-2" />
               Performance
             </TabsTrigger>
             <TabsTrigger value="overview" className="flex items-center">
-              <Activity className="h-4 w-4 mr-2" />
+              <BarChart3 className="h-4 w-4 mr-2" />
               System Overview
             </TabsTrigger>
           </TabsList>
+
+          <TabsContent value="business-impact" className="space-y-6">
+            <BusinessImpactDashboard />
+          </TabsContent>
 
           <TabsContent value="analytics" className="space-y-6">
             <AnalyticsDashboard />
